@@ -1,0 +1,15 @@
+## Interface: 16001
+## Title: Ph4ntomic OneBag Button for Forever
+## Notes: Shows only the backpack button in the bag bar.
+## Author: Ph4ntomic
+## Version: 0.2.36
+## SavedVariables: Ph4ntomicBagsDB
+## IconTexture: Interface\AddOns\Ph4ntomicBags\textures\BrandIcon
+
+src\Helpers.lua
+src\Inventory.lua
+src\Appearance.lua
+src\AutoHide.lua
+src\Ph4ntomicBags.lua
+src\SettingsWidgets.lua
+src\Settings.lua
